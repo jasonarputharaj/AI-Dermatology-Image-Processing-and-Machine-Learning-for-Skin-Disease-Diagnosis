@@ -1,0 +1,2 @@
+# AI-Dermatology-Image-Processing-and-Machine-Learning-for-Skin-Disease-Diagnosis
+AI Dermatology: Image Processing and Machine Learning for Skin Disease Diagnosis This project uses image processing techniques to enhance and analyze skin images for detecting abnormalities. Machine learning models are then trained to classify various skin diseases accurately. The system aims to provide fast, reliable, and automated skin disease 
